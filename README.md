@@ -1,6 +1,8 @@
 # BOM-Material-Inventory-Query-System
 BOM Material Inventory Query System
 # BOM物料库存查询系统
+<img width="1670" height="882" alt="image" src="https://github.com/user-attachments/assets/c2751e04-03af-4c2a-bb47-9d21a87c49d1" />
+<img width="1672" height="892" alt="image" src="https://github.com/user-attachments/assets/ef2e978f-f902-4300-bd36-698a2e7fc5aa" />
 
 ## 📋 项目简介
 
@@ -51,7 +53,7 @@ BOM Material Inventory Query System
 ### 1. 克隆项目
 
 ```bash
-git clone https://github.com/yourusername/bom-inventory-query.git
+git clone [https://github.com/yourusername/bom-inventory-query](https://github.com/zhsummersy/BOM-Material-Inventory-Query-System).git
 cd bom-inventory-query
 ```
 
@@ -82,7 +84,7 @@ DB_CONFIG = {
     'user': '',          # 用户名
     'password': '',             # 密码
     'database': '',         # 数据库名
-    'port': 1433,                # 端口
+    'port': ,                # 端口
     'charset': 'GBK'             # 字符编码
 }
 ```
@@ -260,7 +262,7 @@ A Flask-based BOM (Bill of Materials) material inventory query system that displ
 ### 1. Clone Repository
 
 ```bash
-git clone https://github.com/yourusername/bom-inventory-query.git
+git clone [https://github.com/yourusername/bom-inventory-query](https://github.com/zhsummersy/BOM-Material-Inventory-Query-System).git
 cd bom-inventory-query
 ```
 
@@ -291,7 +293,7 @@ DB_CONFIG = {
     'user': '',          # Username
     'password': '',             # Password
     'database': '',         # Database name
-    'port': 1433,                # Port
+    'port': ,                # Port
     'charset': 'GBK'             # Character encoding
 }
 ```
